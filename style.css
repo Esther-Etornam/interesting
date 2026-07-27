@@ -3,6 +3,10 @@ body{
     font-family:Arial,sans-serif;
     background-color:turquoise
 }
+nav{
+    padding:10px;
+    display: flex;
+}
 nav a{
     background-color: black;
     padding:15px;

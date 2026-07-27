@@ -3,6 +3,7 @@ body{
     font-family:Arial,sans-serif;
     background-color:turquoise;
     font-size:1.5rem;
+    width: 100%;
 }
 nav{
     padding:1rem;
@@ -10,24 +11,22 @@ nav{
 }
 nav a{
     background-color: black;
-    padding:2rem;
+    padding:0.4rem;
 }
 nav a{
     color:white;
     text-decoration: none;
     margin-right:1rem;
-    font-size:2rem;
+    font-size:1rem;
 }
 nav a:hover{
     color:yellow;
 }
 .content{
-    padding:1rem;
 }
 
 /* small phone*/
-@media screen and (max-width:481px) {
+@media (max-width:600px) {
 }
-
 
 

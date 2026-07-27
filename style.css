@@ -20,5 +20,9 @@ nav a:hover{
     padding:20px;
 }
 
+/* small phone*/
+@media screen and (max-width:481px) {
+}
+
 
 
